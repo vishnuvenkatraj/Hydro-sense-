@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automatic Soil Watering System</title>
+    <meta name="description" content="A modern, interactive website for an Automatic Soil Watering System. It showcases the system's features, benefits, and provides a way for users to learn more and get in touch. Includes a live data visualization demo." />
+    <meta property="og:title" content="Automatic Soil Watering System" />
+    <meta property="og:description" content="A modern, interactive website for an Automatic Soil Watering System. It showcases the system's features, benefits, and provides a way for users to learn more and get in touch. Includes a live data visualization demo." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                light: '#4ade80', // green-400
+                DEFAULT: '#22c55e', // green-500
+                dark: '#16a34a', // green-600
+              },
+              secondary: {
+                light: '#f5f5f4', // stone-100
+                DEFAULT: '#a8a29e', // stone-400
+                dark: '#78716c', // stone-500
+              },
+              earth: {
+                light: '#fde68a', // amber-200
+                DEFAULT: '#d97706', // amber-600
+                dark: '#92400e', // amber-800
+              }
+            },
+            animation: {
+              'bounce-slow': 'bounce 3s infinite',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.2.1",
+    "three": "https://aistudiocdn.com/three@^0.166.1",
+    "three/addons/": "https://aistudiocdn.com/three@^0.166.1/examples/jsm/",
+    "three/": "https://aistudiocdn.com/three@^0.180.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-stone-50 dark:bg-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

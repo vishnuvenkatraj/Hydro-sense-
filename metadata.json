@@ -1,0 +1,10 @@
+{
+  "name": "Automatic Soil Watering System",
+  "description": "A modern, interactive website for an Automatic Soil Watering System. It showcases the system's features, benefits, and provides a way for users to learn more and get in touch. Includes a live data visualization demo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
